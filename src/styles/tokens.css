@@ -1,0 +1,119 @@
+/**
+ * Lattice-inspired design system: black primary, white surfaces, soft gray cards.
+ * Dark mode inverts for readable contrast.
+ */
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 0%;
+  --card: 0 0% 100%;
+  --card-foreground: 0 0% 4%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 0 0% 4%;
+  --primary: 0 0% 0%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 0 0% 9%;
+  --muted: 240 5% 96%;
+  --muted-foreground: 240 4% 46%;
+  --accent: 240 5% 96%;
+  --accent-foreground: 0 0% 9%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 240 6% 90%;
+  --input: 240 6% 90%;
+  --ring: 0 0% 0%;
+  --radius: 1rem;
+
+  /* Layout — spacing scales with viewport; one source of truth */
+  --layout-max: 80rem;
+  --layout-gutter: clamp(1rem, 4vw, 1.5rem);
+  --header-height: 4rem;
+  --section-space-y: clamp(3.25rem, 5vw + 1.25rem, 5.5rem);
+  --section-space-y-lg: clamp(4rem, 7vw + 1.25rem, 7rem);
+  --section-space-y-sm: clamp(2.5rem, 4vw + 1rem, 4rem);
+  --section-hero-extra: clamp(1.25rem, 3vw, 2.5rem);
+  --stack-sm: clamp(0.5rem, 1vw + 0.25rem, 0.75rem);
+  --stack: clamp(1rem, 2vw + 0.25rem, 1.75rem);
+  --stack-lg: clamp(1.5rem, 3vw + 0.5rem, 2.5rem);
+  --stack-xl: clamp(2rem, 4vw + 0.75rem, 3.5rem);
+  --stack-2xl: clamp(2.75rem, 5vw + 1rem, 4.5rem);
+  --content-narrow: 42rem;
+  --content-mid: 48rem;
+  --content-hero: 56rem;
+  --content-wide: 72rem;
+  --track-head: -0.03em;
+
+  /* Mapped “surface” tokens → zinc neutrals */
+  --ev-surface: #fafafa;
+  --ev-surface-dim: #e4e4e7;
+  --ev-surface-bright: #ffffff;
+  --ev-surface-variant: #f4f4f5;
+  --ev-surface-container: #f4f4f5;
+  --ev-surface-container-low: #f4f4f5;
+  --ev-surface-container-lowest: #ffffff;
+  --ev-surface-container-high: #e4e4e7;
+  --ev-surface-container-highest: #d4d4d8;
+  --ev-on-surface: #09090b;
+  --ev-on-surface-variant: #71717a;
+  --ev-on-background: #09090b;
+  --ev-on-primary: #ffffff;
+  --ev-on-primary-container: #18181b;
+  --ev-primary-container: #09090b;
+  --ev-primary-fixed: #f4f4f5;
+  --ev-secondary-container: #f4f4f5;
+  --ev-on-secondary: #ffffff;
+  --ev-on-secondary-fixed: #18181b;
+  --ev-on-secondary-fixed-variant: #52525b;
+  --ev-on-secondary-container: #52525b;
+  --ev-secondary-fixed: #e4e4e7;
+  --ev-tertiary: #000000;
+  --ev-tertiary-container: #27272a;
+  --ev-tertiary-fixed: #a1a1aa;
+  --ev-on-tertiary: #ffffff;
+  --ev-on-tertiary-container: #fafafa;
+  --ev-on-tertiary-fixed: #18181b;
+  --ev-on-tertiary-fixed-variant: #3f3f46;
+  --ev-outline: #a1a1aa;
+  --ev-outline-variant: #e4e4e7;
+}
+
+@media (min-width: 768px) {
+  :root {
+    --header-height: 4.5rem;
+  }
+}
+
+.dark {
+  --background: 240 6% 6%;
+  --foreground: 0 0% 98%;
+  --card: 240 5% 8%;
+  --card-foreground: 0 0% 98%;
+  --popover: 240 5% 8%;
+  --popover-foreground: 0 0% 98%;
+  --primary: 0 0% 98%;
+  --primary-foreground: 0 0% 9%;
+  --secondary: 240 4% 16%;
+  --secondary-foreground: 0 0% 98%;
+  --muted: 240 4% 16%;
+  --muted-foreground: 240 5% 64%;
+  --accent: 240 4% 16%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 62% 45%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 240 4% 18%;
+  --input: 240 4% 18%;
+  --ring: 0 0% 98%;
+
+  --ev-surface: #09090b;
+  --ev-surface-dim: #18181b;
+  --ev-surface-bright: #0c0c0e;
+  --ev-surface-variant: #27272a;
+  --ev-surface-container: #18181b;
+  --ev-surface-container-low: #18181b;
+  --ev-surface-container-lowest: #0c0c0e;
+  --ev-surface-container-high: #27272a;
+  --ev-surface-container-highest: #3f3f46;
+  --ev-on-surface: #fafafa;
+  --ev-on-surface-variant: #a1a1aa;
+  --ev-on-background: #fafafa;
+}
